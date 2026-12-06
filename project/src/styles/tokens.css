@@ -1,0 +1,27 @@
+:root {
+  --bg: #f4f6f3;
+  --surface: #ffffff;
+  --ink: #1f2a24;
+  --ink-soft: #55615b;
+  --ink-muted: #88938d;
+  --line: #e2e7e3;
+  --primary: #2c6e4f;
+  --primary-strong: #235840;
+  --primary-soft: #e8f1ec;
+  --sidebar-bg: #1d3b2e;
+  --sidebar-ink: rgba(255, 255, 255, 0.66);
+  --sidebar-w: 232px;
+  --topbar-h: 60px;
+  --radius: 10px;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+
+  --font-sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC',
+    'Hiragino Sans GB', 'Microsoft YaHei', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', 'Cascadia Code', Consolas, monospace;
+}

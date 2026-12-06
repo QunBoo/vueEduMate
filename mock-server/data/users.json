@@ -1,0 +1,16 @@
+[
+  {
+    "username": "admin",
+    "password": "admin123",
+    "name": "管理员",
+    "role": "admin",
+    "email": "admin@edumate.dev"
+  },
+  {
+    "username": "teacher",
+    "password": "teacher123",
+    "name": "林岚",
+    "role": "teacher",
+    "email": "linlan@edumate.dev"
+  }
+]

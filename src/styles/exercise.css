@@ -1,0 +1,90 @@
+/* 练习类组件共用外框：填空 / 找茬 / 选择题 */
+.exercise {
+  margin: var(--space-5) 0;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  background: var(--surface);
+  overflow: hidden;
+}
+
+.exercise__head {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  padding: 10px 14px;
+  border-bottom: 1px solid var(--line);
+  background: var(--surface-muted);
+}
+
+.exercise__tag {
+  padding: 1px 7px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent-strong);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+}
+
+.exercise__title {
+  color: var(--ink);
+  font-size: var(--text-sm);
+  font-weight: 600;
+}
+
+.exercise__hint {
+  color: var(--ink-muted);
+  font-size: var(--text-xs);
+}
+
+.exercise__body {
+  padding: var(--space-4);
+}
+
+.exercise__foot {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  padding: 10px 14px;
+  border-top: 1px solid var(--line);
+  background: var(--bg);
+}
+
+.exercise__msg {
+  font-size: var(--text-xs);
+  line-height: 1.6;
+}
+
+.exercise__msg--ok {
+  color: var(--accent);
+}
+
+.exercise__msg--bad {
+  color: var(--warn);
+}
+
+.exercise__msg--muted {
+  color: var(--ink-muted);
+}
+
+.exercise__actions {
+  display: flex;
+  gap: var(--space-2);
+  margin-left: auto;
+}
+
+.exercise__note {
+  margin-top: var(--space-3);
+  padding: var(--space-3);
+  border-radius: var(--radius-sm);
+  background: var(--surface-muted);
+  color: var(--ink-soft);
+  font-size: var(--text-sm);
+  line-height: 1.7;
+}
+
+.exercise__note strong {
+  color: var(--ink);
+}

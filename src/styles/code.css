@@ -1,0 +1,83 @@
+/* CodeBlock 的行号与代码必须同字号同高，否则会错行 */
+.code__pre code {
+  font-family: inherit;
+  font-size: inherit;
+  line-height: inherit;
+}
+
+/* 代码高亮配色：与站点设计令牌同一套灰绿基调 */
+.hljs-comment,
+.hljs-quote {
+  color: #9a948a;
+  font-style: italic;
+}
+
+.hljs-keyword,
+.hljs-selector-tag,
+.hljs-literal,
+.hljs-doctag,
+.hljs-meta .hljs-keyword {
+  color: #7a4a9e;
+}
+
+.hljs-string,
+.hljs-regexp,
+.hljs-addition,
+.hljs-meta .hljs-string {
+  color: #2c6e4f;
+}
+
+.hljs-number,
+.hljs-symbol,
+.hljs-bullet {
+  color: #a8501c;
+}
+
+.hljs-title,
+.hljs-title.function_,
+.hljs-section {
+  color: #1f5f45;
+  font-weight: 600;
+}
+
+.hljs-title.class_,
+.hljs-type,
+.hljs-built_in {
+  color: #235840;
+}
+
+.hljs-variable,
+.hljs-params,
+.hljs-subst {
+  color: #1b1a18;
+}
+
+.hljs-tag,
+.hljs-name,
+.hljs-selector-id,
+.hljs-selector-class {
+  color: #a3512a;
+}
+
+.hljs-attr,
+.hljs-attribute,
+.hljs-property {
+  color: #5b4b8a;
+}
+
+.hljs-selector-pseudo,
+.hljs-pseudo {
+  color: #6b4b8a;
+}
+
+.hljs-deletion {
+  color: #b03a2e;
+}
+
+.hljs-emphasis {
+  font-style: italic;
+}
+
+.hljs-strong {
+  font-weight: 600;
+}
